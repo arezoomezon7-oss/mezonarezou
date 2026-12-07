@@ -153,20 +153,17 @@ footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px;border
 var CONFIG={
   phone:"09129490093",
   whatsapp:"989129490093",
-  address:"تهران، خیابان نمونه، پلاک ۱۰",
-  hours:"شنبه تا پنجشنبه، ۱۰ تا ۲۰",
-  lat:35.6892, lng:51.3890
+  address:"برای دریافت نشانی دقیق، لطفاً تماس بگیرید.",
+  hours:"برای هماهنگی وقت مراجعه، تماس بگیرید."
 };
 var wa="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("سلام، برای مشاوره و سفارش دوخت در مزون آرزو پیام می‌دهم.");
-var mapLink="https://www.google.com/maps?q="+CONFIG.lat+","+CONFIG.lng;
 document.querySelectorAll("[data-call]").forEach(function(a){a.href="tel:"+CONFIG.phone});
 document.querySelectorAll("[data-wa]").forEach(function(a){a.href=wa;a.target="_blank";a.rel="noopener"});
-document.querySelectorAll("[data-map]").forEach(function(a){a.href=mapLink;a.target="_blank";a.rel="noopener"});
 document.getElementById("phoneText").textContent=CONFIG.phone;
 document.getElementById("waText").textContent=CONFIG.phone;
 document.getElementById("addr").textContent=CONFIG.address;
 document.getElementById("hours").textContent=CONFIG.hours;
-document.getElementById("map").innerHTML='<iframe title="نقشه مزون" loading="lazy" src="https://maps.google.com/maps?q='+CONFIG.lat+','+CONFIG.lng+'&z=16&output=embed"></iframe>';
+document.getElementById("map").innerHTML='<div><p style="margin-bottom:14px;color:var(--muted)">برای دریافت نشانی دقیق مزون و هماهنگی وقت مراجعه، با ما تماس بگیرید.</p><a class="btn" href="tel:'+CONFIG.phone+'">تماس با مزون</a></div>';
 </script>
 </body>
 </html>
