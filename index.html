@@ -3,105 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مزون آرزو | طراحی، دوخت، فروش و اجاره لباس عروس</title>
-<meta name="description" content="مزون آرزو: طراحی و دوخت لباس عروس با سلیقه شما، فروش و اجاره لباس عروس. تماس تلفنی و واتساپ، آدرس مزون روی نقشه.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap">
+<title>مزون آرزو | طراحی و دوخت لباس عروس و مجلسی</title>
+<meta name="description" content="مزون آرزو؛ طراحی و دوخت اختصاصی لباس عروس و مجلسی با توجه به سلیقه، اندام و جزئیات دلخواه شما.">
+<meta name="theme-color" content="#6b2340">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap">
 <style>
-:root{--ink:#2b1620;--wine:#6b2340;--rose:#d7aeb8;--pearl:#fbf8f7;--gold:#a8844a;--line:#e8dadd;--bg:#fbf8f7;--card:#fff;--muted:#6f5b63}
+:root{--ink:#2b1620;--wine:#6b2340;--rose:#d7aeb8;--pearl:#fbf8f7;--gold:#a8844a;--line:#eadde0;--bg:#fbf8f7;--card:#fff;--muted:#715e66}
 @media (prefers-color-scheme:dark){:root{--ink:#f6eef0;--wine:#e2a3bb;--rose:#7a4558;--pearl:#1c1217;--gold:#d2b07a;--line:#3a2a32;--bg:#1c1217;--card:#26181f;--muted:#b9a5ad}}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{font-family:Vazirmatn,Tahoma,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;font-size:17px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:Vazirmatn,Tahoma,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;font-size:16px}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.logo{font-weight:800;font-size:20px;color:var(--wine);text-decoration:none}
-nav a{margin-inline-start:18px;text-decoration:none;font-size:15px;color:var(--muted)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:18px}
+.logo{font-weight:800;font-size:21px;color:var(--wine);text-decoration:none;letter-spacing:-.4px}
+nav{display:flex;align-items:center;gap:22px}
+nav a{text-decoration:none;font-size:14px;color:var(--muted);transition:color .2s}
 nav a:hover{color:var(--wine)}
-@media(max-width:640px){nav a.hide{display:none}}
-.hero{padding:72px 0 56px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.35;font-weight:800;color:var(--wine)}
-.hero p{margin:18px 0 28px;color:var(--muted);max-width:30em}
-.hero-img{aspect-ratio:3/4;border-radius:200px 200px 12px 12px;overflow:hidden;background:linear-gradient(160deg,var(--rose),var(--wine))}
-.hero-img img{width:100%;height:100%;object-fit:cover;display:block}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:40px}.hero-img{max-width:340px;margin:auto;order:-1}}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:600;border:2px solid var(--wine);background:var(--wine);color:#fff}
+.hero{padding:76px 0 66px;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.3px;margin-bottom:12px}
+.eyebrow:before{content:"";width:26px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(34px,5.6vw,58px);line-height:1.38;font-weight:800;color:var(--wine);letter-spacing:-1px}
+.hero p{margin:18px 0 28px;color:var(--muted);max-width:32em;font-size:17px}
+.hero-img{aspect-ratio:3/4;max-width:420px;width:100%;justify-self:center;border-radius:220px 220px 14px 14px;overflow:hidden;background:linear-gradient(160deg,var(--rose),var(--wine));box-shadow:0 24px 60px rgba(65,24,43,.13)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:38px;gap:28px}.hero-img{max-width:330px;order:-1}.hero p{font-size:16px}}
+.btns{display:flex;flex-wrap:wrap;gap:11px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 24px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;border:1.5px solid var(--wine);background:var(--wine);color:#fff;transition:transform .2s,filter .2s}
 .btn.alt{background:transparent;color:var(--wine)}
-.btn.wa{background:#1f8f4e;border-color:#1f8f4e}
-.btn:hover{filter:brightness(1.1)}
-section{padding:64px 0;border-top:1px solid var(--line)}
-h2{font-size:30px;font-weight:800;color:var(--wine);margin-bottom:8px}
-.sub{color:var(--muted);margin-bottom:32px}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.svc{padding:24px;border:1px solid var(--line);background:var(--card)}
-.svc:nth-child(odd){border-radius:28px 6px 28px 6px}
-.svc:nth-child(even){border-radius:6px 28px 6px 28px}
-.svc h3{font-size:20px;color:var(--gold);margin-bottom:6px}
-.svc p{font-size:15px;color:var(--muted)}
-.gallery{columns:3 220px;column-gap:14px}
-.gallery figure{break-inside:avoid;margin-bottom:14px;border-radius:10px;overflow:hidden;background:linear-gradient(160deg,var(--rose),var(--wine));min-height:200px;position:relative}
-.gallery img{width:100%;display:block}
-.gallery figcaption{position:absolute;inset:auto 0 0 0;padding:8px 12px;background:rgba(43,22,32,.6);color:#fff;font-size:14px}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.btn.wa{background:#218b55;border-color:#218b55;color:#fff}
+.btn:hover{filter:brightness(1.08);transform:translateY(-2px)}
+section{padding:66px 0;border-top:1px solid var(--line)}
+.section-head{margin-bottom:30px}
+h2{font-size:clamp(25px,3vw,32px);font-weight:800;color:var(--wine);margin-bottom:7px}
+.sub{color:var(--muted);font-size:15px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.svc{padding:23px 24px;border:1px solid var(--line);background:var(--card);border-radius:18px;transition:transform .2s,border-color .2s}
+.svc:hover{transform:translateY(-3px);border-color:var(--rose)}
+.svc h3{font-size:18px;color:var(--gold);margin-bottom:6px}
+.svc p{font-size:14px;color:var(--muted)}
+.gallery{columns:3 235px;column-gap:16px}
+.gallery figure{break-inside:avoid;margin:0 0 16px;border-radius:15px;overflow:hidden;background:var(--card);position:relative;box-shadow:0 7px 24px rgba(45,20,31,.08);isolation:isolate}
+.gallery-link{display:block;overflow:hidden}
+.gallery img{width:100%;height:auto;display:block;transition:transform .45s ease}
+.gallery figure:hover img{transform:scale(1.035)}
+.gallery figure:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(27,12,19,.58));pointer-events:none;opacity:.92}
+.gallery figcaption{position:absolute;z-index:1;inset:auto 0 0;padding:24px 14px 12px;color:#fff;font-size:13px;font-weight:500;pointer-events:none}
+.gallery figure.social-crop .gallery-link{aspect-ratio:4/5}
+.gallery figure.social-crop img{width:100%;height:100%;object-fit:cover;object-position:center 78%}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px}
 @media(max-width:760px){.contact{grid-template-columns:1fr}}
-.info p{margin-bottom:10px}
+.info p{margin-bottom:11px;color:var(--muted)}
 .info strong{color:var(--wine)}
-.map{min-height:300px;border-radius:14px;overflow:hidden;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;background:var(--card);text-align:center;padding:20px}
+.map{min-height:300px;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;background:var(--card);text-align:center;padding:20px}
 .map iframe{width:100%;height:320px;border:0}
-footer{padding:28px 0;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
-@media(prefers-reduced-motion:no-preference){.hero-img{animation:rise .9s ease both}@keyframes rise{from{opacity:0;transform:translateY(16px)}}}
+footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:560px){.wrap{padding:0 16px}header .wrap{min-height:60px}nav{gap:13px}nav a{font-size:12px}.gallery{columns:2 145px;column-gap:10px}.gallery figure{margin-bottom:10px;border-radius:11px}.gallery figcaption{font-size:11px;padding:20px 9px 9px}section{padding:52px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
 <a class="logo" href="#top">مزون آرزو</a>
-<nav><a href="#services" class="hide">خدمات</a><a href="#gallery" class="hide">نمونه کارها</a><a href="#contact">تماس</a></nav>
+<nav aria-label="منوی اصلی"><a href="#services">خدمات</a><a href="#gallery">نمونه‌کارها</a><a href="#contact">تماس</a></nav>
 </div></header>
 
 <main id="top">
 <div class="wrap hero">
 <div>
-<h1>لباس عروسی که شبیه رویای شماست</h1>
-<p>طراحی و دوخت اختصاصی، فروش و اجاره لباس عروس. با ما تماس بگیرید و وقت پرو رزرو کنید.</p>
+<div class="eyebrow">طراحی و دوخت اختصاصی</div>
+<h1>لباسی برای درخشیدن در لحظه‌های خاص شما</h1>
+<p>از لباس عروس تا لباس مجلسی؛ طراحی و دوخت با توجه به سلیقه شما و با دقت در ظریف‌ترین جزئیات.</p>
 <div class="btns">
-<a class="btn" data-call href="#contact">تماس تلفنی</a>
+<a class="btn" href="#gallery">دیدن نمونه‌کارها</a>
 <a class="btn wa" data-wa href="#contact">پیام در واتساپ</a>
-<a class="btn alt" data-map href="#contact">مسیر مزون</a>
+<a class="btn alt" data-call href="#contact">تماس تلفنی</a>
 </div>
 </div>
-<div class="hero-img"><img src="images/hero.jpg" alt="لباس عروس مزون" onerror="this.remove()"></div>
+<div class="hero-img"><img src="images/15.jpg" alt="نمونه لباس مجلسی صورتی طراحی و دوخت مزون آرزو"></div>
 </div>
 
 <section id="services"><div class="wrap">
+<div class="section-head">
 <h2>خدمات مزون</h2>
-<p class="sub">از ایده تا روز عروسی کنار شما هستیم.</p>
+<p class="sub">از ایده و انتخاب پارچه تا پرو و آماده‌شدن لباس، همراه شما هستیم.</p>
+</div>
 <div class="services">
-<div class="svc"><h3>طراحی</h3><p>مدل لباس را با هم طراحی می‌کنیم؛ متناسب با اندام، سلیقه و مراسم شما.</p></div>
-<div class="svc"><h3>دوخت</h3><p>دوخت اختصاصی با پارچه و تور مرغوب و چند مرحله پرو تا اندازه کامل.</p></div>
-<div class="svc"><h3>فروش</h3><p>لباس‌های آماده در مدل‌ها و سایزهای مختلف، با امکان اصلاح اندازه.</p></div>
-<div class="svc"><h3>اجاره</h3><p>اجاره لباس عروس برای روز مراسم، تمیز و آماده تحویل.</p></div>
+<div class="svc"><h3>طراحی اختصاصی</h3><p>طراحی مدل متناسب با اندام، سلیقه و حال‌وهوای مراسم شما.</p></div>
+<div class="svc"><h3>دوخت لباس عروس</h3><p>دوخت ظریف و اختصاصی با توجه به فرم لباس، تور و جزئیات موردنظر شما.</p></div>
+<div class="svc"><h3>لباس مجلسی</h3><p>طراحی و دوخت لباس‌های مجلسی با تمرکز بر برش، تن‌خور و تزئینات.</p></div>
+<div class="svc"><h3>جزئیات دست‌دوز</h3><p>توجه به دانتل، اپلیکه، سنگ‌دوزی و ظرافت‌های تکمیل‌کننده هر لباس.</p></div>
 </div>
 </div></section>
 
 <section id="gallery"><div class="wrap">
-<h2>نمونه کارها</h2>
-<p class="sub">بخشی از لباس‌هایی که طراحی و دوخته‌ایم.</p>
+<div class="section-head">
+<h2>نمونه‌کارها</h2>
+<p class="sub">نگاهی به طراحی‌ها، دوخت‌ها و جزئیات اجراشده در مزون آرزو.</p>
+</div>
 <div class="gallery">
-<figure><img src="images/1.jpg" alt="نمونه لباس عروس ۱" loading="lazy" onerror="this.remove()"><figcaption>طراحی و دوخت</figcaption></figure>
-<figure><img src="images/2.jpg" alt="نمونه لباس عروس ۲" loading="lazy" onerror="this.remove()"><figcaption>دوخت اختصاصی</figcaption></figure>
-<figure><img src="images/3.jpg" alt="نمونه لباس عروس ۳" loading="lazy" onerror="this.remove()"><figcaption>فروش</figcaption></figure>
-<figure><img src="images/4.jpg" alt="نمونه لباس عروس ۴" loading="lazy" onerror="this.remove()"><figcaption>اجاره</figcaption></figure>
-<figure><img src="images/5.jpg" alt="نمونه لباس عروس ۵" loading="lazy" onerror="this.remove()"><figcaption>طراحی و دوخت</figcaption></figure>
-<figure><img src="images/6.jpg" alt="نمونه لباس عروس ۶" loading="lazy" onerror="this.remove()"><figcaption>فروش</figcaption></figure>
+<figure><a class="gallery-link" href="images/01.jpg" target="_blank" rel="noopener"><img src="images/01.jpg" alt="لباس عروس سفید با یقه و آستین دانتل" loading="lazy" decoding="async"></a><figcaption>لباس عروس با دانتل ظریف</figcaption></figure>
+<figure><a class="gallery-link" href="images/03.jpg" target="_blank" rel="noopener"><img src="images/03.jpg" alt="لباس عروس روشن در فضای باز" loading="lazy" decoding="async"></a><figcaption>لباس عروس؛ نمای تن‌خور</figcaption></figure>
+<figure><a class="gallery-link" href="images/04.jpg" target="_blank" rel="noopener"><img src="images/04.jpg" alt="عروس با لباس سفید در کنار داماد" loading="lazy" decoding="async"></a><figcaption>استایل مراسم عروسی</figcaption></figure>
+<figure><a class="gallery-link" href="images/05.jpg" target="_blank" rel="noopener"><img src="images/05.jpg" alt="لباس روشن مجلسی در کنار کت‌وشلوار داماد" loading="lazy" decoding="async"></a><figcaption>لباس مجلسی روشن</figcaption></figure>
+<figure><a class="gallery-link" href="images/06.jpg" target="_blank" rel="noopener"><img src="images/06.jpg" alt="جزئیات تور و پوشش سر عروس" loading="lazy" decoding="async"></a><figcaption>جزئیات تور و دانتل</figcaption></figure>
+<figure><a class="gallery-link" href="images/02.jpg" target="_blank" rel="noopener"><img src="images/02.jpg" alt="نمای نزدیک از سنگ‌دوزی و تزئینات لباس" loading="lazy" decoding="async"></a><figcaption>سنگ‌دوزی و تزئینات دست‌دوز</figcaption></figure>
+<figure class="social-crop"><a class="gallery-link" href="images/07.jpg" target="_blank" rel="noopener"><img src="images/07.jpg" alt="لباس عروس با گل‌دوزی رنگی" loading="lazy" decoding="async"></a><figcaption>گل‌دوزی روی لباس عروس</figcaption></figure>
+<figure><a class="gallery-link" href="images/08.jpg" target="_blank" rel="noopener"><img src="images/08.jpg" alt="جزئیات دوخت پارچه سبز روی چرخ خیاطی" loading="lazy" decoding="async"></a><figcaption>دوخت و آماده‌سازی جزئیات</figcaption></figure>
+<figure><a class="gallery-link" href="images/09.jpg" target="_blank" rel="noopener"><img src="images/09.jpg" alt="پارچه سبز با اپلیکه و گل‌های طلایی" loading="lazy" decoding="async"></a><figcaption>اپلیکه و گل‌دوزی برجسته</figcaption></figure>
+<figure class="social-crop"><a class="gallery-link" href="images/10.jpg" target="_blank" rel="noopener"><img src="images/10.jpg" alt="لباس عروس با گل‌دوزی ظریف" loading="lazy" decoding="async"></a><figcaption>لباس عروس با جزئیات گل‌دوزی</figcaption></figure>
+<figure><a class="gallery-link" href="images/13.jpg" target="_blank" rel="noopener"><img src="images/13.jpg" alt="پارچه مشکی و الگوی برش لباس" loading="lazy" decoding="async"></a><figcaption>آماده‌سازی و برش پارچه</figcaption></figure>
+<figure><a class="gallery-link" href="images/14.jpg" target="_blank" rel="noopener"><img src="images/14.jpg" alt="بالاتنه دانتل مشکی روی مانکن" loading="lazy" decoding="async"></a><figcaption>بالاتنه دانتل مشکی</figcaption></figure>
+<figure><a class="gallery-link" href="images/16.jpg" target="_blank" rel="noopener"><img src="images/16.jpg" alt="پارچه قرمز با طرح هندسی در حال دوخت" loading="lazy" decoding="async"></a><figcaption>دوخت پارچه طرح‌دار</figcaption></figure>
+<figure><a class="gallery-link" href="images/17.jpg" target="_blank" rel="noopener"><img src="images/17.jpg" alt="جزئیات فرم‌دهی پارچه آبی خاکستری" loading="lazy" decoding="async"></a><figcaption>فرم‌دهی و جزئیات پارچه</figcaption></figure>
+<figure><a class="gallery-link" href="images/18.jpg" target="_blank" rel="noopener"><img src="images/18.jpg" alt="پارچه‌های قرمز و کرم با تکه‌دوزی ستاره‌ای" loading="lazy" decoding="async"></a><figcaption>تکه‌دوزی و ترکیب پارچه</figcaption></figure>
 </div>
 </div></section>
 
 <section id="contact"><div class="wrap">
+<div class="section-head">
 <h2>تماس و آدرس</h2>
-<p class="sub">برای رزرو وقت پرو تماس بگیرید یا در واتساپ پیام بدهید.</p>
+<p class="sub">برای مشاوره، سفارش دوخت یا هماهنگی وقت پرو با ما در ارتباط باشید.</p>
+</div>
 <div class="contact">
 <div class="info">
 <p><strong>تلفن:</strong> <a data-call id="phoneText" href="#"></a></p>
@@ -122,15 +147,14 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:14px;border
 <footer>© مزون آرزو | mezonarezou.ir</footer>
 
 <script>
-/* فقط همین بخش را ویرایش کنید */
 var CONFIG={
-  phone:"09129490093",          // شماره تماس
-  whatsapp:"989129490093",      // واتساپ با کد کشور و بدون صفر اول
+  phone:"09129490093",
+  whatsapp:"989129490093",
   address:"تهران، خیابان نمونه، پلاک ۱۰",
   hours:"شنبه تا پنجشنبه، ۱۰ تا ۲۰",
-  lat:35.6892, lng:51.3890      // مختصات مزون (از گوگل‌مپ کپی کنید)
+  lat:35.6892, lng:51.3890
 };
-var wa="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("سلام، برای وقت پرو در مزون پیام می‌دهم.");
+var wa="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("سلام، برای مشاوره و سفارش دوخت در مزون آرزو پیام می‌دهم.");
 var mapLink="https://www.google.com/maps?q="+CONFIG.lat+","+CONFIG.lng;
 document.querySelectorAll("[data-call]").forEach(function(a){a.href="tel:"+CONFIG.phone});
 document.querySelectorAll("[data-wa]").forEach(function(a){a.href=wa;a.target="_blank";a.rel="noopener"});
