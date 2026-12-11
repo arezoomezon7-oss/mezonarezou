@@ -68,6 +68,22 @@ details p{padding-top:9px;font-size:13px}
 footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid var(--line);font-size:12px}
 footer a{color:var(--wine);text-decoration:none}
 @media(max-width:720px){.wrap{width:calc(100% - 30px)}.hero,.cols{grid-template-columns:1fr;gap:25px}.photo{max-width:320px;order:-1}.tiles{grid-template-columns:1fr}nav{gap:11px}nav a{font-size:11px}.hero{padding-top:35px}.section{padding:45px 0}}
+
+/* Persistent contact shortcuts: available while the visitor scrolls */
+.quick-contact{position:fixed;z-index:1000;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));width:min(760px,calc(100% - 28px));display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;padding:8px;background:rgba(255,255,255,.97);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 38px rgba(43,20,32,.22);backdrop-filter:blur(14px)}
+.quick-contact a{min-width:0;min-height:48px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 5px;border-radius:12px;text-decoration:none;font-size:13px;font-weight:700;line-height:1.5;color:var(--wine);background:#f6eef0;border:1px solid transparent;white-space:nowrap}
+.quick-contact a.quick-call{background:var(--wine);color:#fff}
+.quick-contact a.quick-wa{background:#e7f4ec;color:#17643d}
+.quick-contact a.quick-bale{background:#e9f1fb;color:#1d4e87}
+.quick-contact a.quick-ig{background:#f8edf2;color:#8c3158}
+body{padding-bottom:104px}
+@media(max-width:520px){
+ .quick-contact{width:calc(100% - 18px);bottom:calc(7px + env(safe-area-inset-bottom));gap:5px;padding:6px;border-radius:15px}
+ .quick-contact a{min-height:47px;padding:7px 2px;font-size:10px;border-radius:10px;white-space:normal}
+ body{padding-bottom:92px}
+}
+@media(prefers-reduced-motion:reduce){.quick-contact a{transition:none}}
+
 </style>
 </head>
 <body>
@@ -120,8 +136,16 @@ footer a{color:var(--wine);text-decoration:none}
 <details><summary>برای مراجعه در شیراز یا معالی‌آباد چطور هماهنگ کنم؟</summary><p>برای دریافت نشانی و هماهنگی وقت مشاوره، پیش از مراجعه از طریق تلفن یا واتساپ با مزون آرزو در ارتباط باشید.</p></details>
 </div></div></section>
 
-<section class="section" id="contact"><div class="wrap callout"><h2>برای طراحی لباس عروس با مزون آرزو در ارتباط باشید</h2><p>برای ارسال عکس مدل دلخواه، پرسش درباره خدمات یا هماهنگی مشاوره با ما تماس بگیرید.</p><a class="btn" href="https://wa.me/989129490093?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D9%84%D8%A8%D8%A7%D8%B3%20%D8%B9%D8%B1%D9%88%D8%B3%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener">پیام در واتساپ</a><a class="btn alt" href="tel:09129490093">۰۹۱۲۹۴۹۰۰۹۳</a><a class="btn alt" href="https://www.instagram.com/arezou.hajati.mezon/" target="_blank" rel="noopener noreferrer">اینستاگرام مزون</a><a class="btn alt" href="https://ble.ir/" target="_blank" rel="noopener noreferrer">ورود به بله · @arezoumezonn</a></div></section>
+<section class="section" id="contact"><div class="wrap callout"><h2>برای طراحی لباس عروس با مزون آرزو در ارتباط باشید</h2><p>برای ارسال عکس مدل دلخواه، پرسش درباره خدمات یا هماهنگی مشاوره با ما تماس بگیرید.</p><a class="btn" href="https://wa.me/989129490093?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D9%84%D8%A8%D8%A7%D8%B3%20%D8%B9%D8%B1%D9%88%D8%B3%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener">پیام در واتساپ</a><a class="btn alt" href="tel:09129490093">۰۹۱۲۹۴۹۰۰۹۳</a><a class="btn alt" href="https://www.instagram.com/arezou.hajati.mezon/" target="_blank" rel="noopener noreferrer">اینستاگرام مزون</a><a class="btn alt" href="https://ble.ir/arezoumezonn" target="_blank" rel="noopener noreferrer">تماس با بله · @arezoumezonn</a></div></section>
 </main>
 <footer>© مزون آرزو · <a href="/">صفحه اصلی</a> · <a href="https://www.instagram.com/arezou.hajati.mezon/" target="_blank" rel="noopener noreferrer">اینستاگرام مزون</a></footer>
+
+<nav class="quick-contact" aria-label="راه‌های ارتباط سریع و همیشگی">
+<a class="quick-call" href="tel:09129490093" aria-label="تماس تلفنی با مزون آرزو">تماس</a>
+<a class="quick-wa" href="https://wa.me/989129490093?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D9%84%D8%A8%D8%A7%D8%B3%20%D8%B9%D8%B1%D9%88%D8%B3%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener noreferrer" aria-label="گفت‌وگو با مزون آرزو در واتساپ">واتساپ</a>
+<a class="quick-bale" href="https://ble.ir/arezoumezonn" target="_blank" rel="noopener noreferrer" aria-label="تماس با مزون آرزو در پیام‌رسان بله">تماس با بله</a>
+<a class="quick-ig" href="https://www.instagram.com/arezou.hajati.mezon/" target="_blank" rel="noopener noreferrer" aria-label="مشاهده صفحه اینستاگرام مزون آرزو">اینستاگرام</a>
+</nav>
+
 </body>
 </html>
