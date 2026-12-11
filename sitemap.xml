@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://mezonarezou.ir/</loc>
-    <lastmod>2026-12-07</lastmod>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://mezonarezou.ir/</loc><lastmod>2026-12-11</lastmod>
     <image:image><image:loc>https://mezonarezou.ir/images/01.jpg</image:loc></image:image>
     <image:image><image:loc>https://mezonarezou.ir/images/02.jpg</image:loc></image:image>
     <image:image><image:loc>https://mezonarezou.ir/images/03.jpg</image:loc></image:image>
@@ -21,9 +18,7 @@
     <image:image><image:loc>https://mezonarezou.ir/images/18.jpg</image:loc></image:image>
     <image:image><image:loc>https://mezonarezou.ir/images/19.jpg</image:loc></image:image>
   </url>
-  <url>
-    <loc>https://mezonarezou.ir/bridal-dress-shiraz/</loc>
-    <lastmod>2026-12-07</lastmod>
+  <url><loc>https://mezonarezou.ir/bridal-dress-shiraz/</loc><lastmod>2026-12-11</lastmod>
     <image:image><image:loc>https://mezonarezou.ir/images/01.jpg</image:loc></image:image>
     <image:image><image:loc>https://mezonarezou.ir/images/02.jpg</image:loc></image:image>
     <image:image><image:loc>https://mezonarezou.ir/images/04.jpg</image:loc></image:image>
@@ -31,4 +26,9 @@
     <image:image><image:loc>https://mezonarezou.ir/images/07.jpg</image:loc></image:image>
     <image:image><image:loc>https://mezonarezou.ir/images/10.jpg</image:loc></image:image>
   </url>
+  <url><loc>https://mezonarezou.ir/evening-dress-shiraz/</loc><lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://mezonarezou.ir/images/14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mezonarezou.ir/images/16.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://mezonarezou.ir/bridal-dress-guide/</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>
